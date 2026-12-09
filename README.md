@@ -149,7 +149,7 @@ As part of the program, Snakemake will download the program's dependencies and c
   - mmseqs2
   - python + the biopython & pandas packages
   - prodigal
-  - R (tidyverse, Rmarkdown, cowplot, knitr, pandoc, kableextra, texlive-core)
+  - R + the tidyverse, Rmarkdown, cowplot, knitr, pandoc, kableextra, texlive-core packages
      
 ## Modules
 
