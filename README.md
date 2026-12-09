@@ -139,7 +139,18 @@ snakemake_workflow/
 ```
 
 ---
+## Installed software
 
+As part of the program, Snakemake will download the program's dependencies and create conda environments for each rule.  The tools installed are listed below (the exact list and minimum versions are specified in the environment files `workflow/envs/`)
+  - Art
+  - bwa
+  - Gatk4
+  - samtools
+  - mmseqs2
+  - python + the biopython & pandas packages
+  - prodigal
+  - R (tidyverse, Rmarkdown, cowplot, knitr, pandoc, kableextra, texlive-core)
+     
 ## Modules
 
 ### mutate
