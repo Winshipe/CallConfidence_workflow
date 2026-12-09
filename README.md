@@ -40,8 +40,8 @@ Follow the instructions at https://www.anaconda.com/download
 ### 1. Install Snakemake
 
 ```bash
-conda create -n snakemake -c conda-forge -c bioconda snakemake>=8.23
-conda activate snakemake
+conda create -n callconfidence -c conda-forge -c bioconda snakemake>=8.23
+conda activate callconfidence
 ```
 
 If you're running snakemake on a cluster with a scheduler, you will likely need to add an executor plugin to allow snakemake to talk to the cluster's scheduler.  https://snakemake.github.io/snakemake-plugin-catalog/index.html  If you're unsure which to add, talk to your cluster's support staff
