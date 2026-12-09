@@ -52,8 +52,8 @@ Edit `config/config.yaml`:
 
 - Add your reference FASTA paths under `references`.
 - Point `annotation.mmseqs_databases` at your MMseqs2-formatted databases of targets you would like to annotate for (e.g. mobile elements).
-       -   You will need to download and install these yourself (for licensing reasons)
-       -   See the MMSeqs2 documentation for how to prepare databases from e.g. fasta files
+- You will need to download and install the databases yourself (for licensing reasons)
+- See the MMSeqs2 documentation for how to prepare databases from e.g. fasta files
 - Define blend scenarios under `scenarios`.
 - Optionally supply real MiSeq reads for empirical error-profile learning under
   `simulation.empirical_reads_R1/R2`.
